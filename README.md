@@ -21,7 +21,7 @@ Run the following steps **exactly**:
 
 ## Gameplay
 
-You are a member of the UO Cybersecurity Club. After a weekly meeting on ransomware, a mysterious new member approaches you and asks you to drop your favourite files into a shared folder — then holds them hostage. Your job is to undo each of their six attack techniques and get your files back.
+You are a member of the UO Cybersecurity Club. After a weekly meeting on ransomware, a mysterious new member approaches you and asks you to drop your favourite files into a shared folder, then holds them hostage. Your job is to undo each of their six attack techniques and get your files back.
 
 ### Levels
 
