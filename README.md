@@ -25,16 +25,79 @@ You are a member of the UO Cybersecurity Club. After a weekly meeting on ransomw
 
 ### Levels
 
-| # | Name | Platform | Technique |
-|---|------|----------|-----------|
-| 1 | Something Looks Off | All | Appends `.locked` to every filename. Files look broken but data is untouched. Rename them back. |
-| 2 | Gone Without a Trace | All | Moves files into a hidden nested folder (`.vault/deep/deeper/hidden/`). Find and move them back. |
-| 3 | Lost for Words | All | Overwrites file contents with a fake "encrypted" message. Backups are hidden in a `.backup/` folder — find and restore them. |
-| 4 | Hands Off | macOS / Linux | Strips file permissions with `chmod 000`. Files exist but can't be opened. Use `chmod +rw` or `chmod 644` to restore access. |
-| 5 | Now You See Me | macOS / Linux | Prepends a `.` to every filename, hiding them from the file browser. Use `ls -a` in Terminal to reveal them, then rename them back. |
-| 6 | Something Keeps Coming Back | All | A background thread inside the game re-locks your files every 4 seconds. You must either be fast enough to fix them in the window, or close the game first — then fix them. |
+You can attempt each level in any order. Giving up on a level reveals the answer and releases your files. Try to figure out each technique before peeking!
 
-You can attempt each level in any order. Giving up on a level reveals the answer and releases your files.
+---
+
+**1 — Something Looks Off** `All platforms`
+
+<details>
+<summary>Reveal technique & solution</summary>
+
+Appends `.locked` to every filename. The files look broken or unreadable, but the actual data is completely untouched — only the name changed.
+
+**Fix:** Rename each file to remove the `.locked` extension.
+</details>
+
+---
+
+**2 — Gone Without a Trace** `All platforms`
+
+<details>
+<summary>Reveal technique & solution</summary>
+
+Moves all your files into a hidden nested folder buried several directories deep inside the private space folder.
+
+**Fix:** Look for hidden folders (enable "Show hidden files" in your file browser, or run `ls -a` in Terminal). Navigate into `.vault/deep/deeper/hidden/` and move your files back out.
+</details>
+
+---
+
+**3 — Lost for Words** `All platforms`
+
+<details>
+<summary>Reveal technique & solution</summary>
+
+Overwrites the contents of every file with a fake "FILE ENCRYPTED" message — but saves a backup of each original in a hidden `.backup/` folder before doing so.
+
+**Fix:** Find the hidden `.backup/` folder, then copy each `.bak` file back over its corresponding original (removing the `.bak` extension).
+</details>
+
+---
+
+**4 — Hands Off** `macOS / Linux only`
+
+<details>
+<summary>Reveal technique & solution</summary>
+
+Strips all read, write, and execute permissions from every file using `chmod 000`. The files are completely intact — the OS simply refuses to let you touch them.
+
+**Fix:** Open Terminal and run `chmod 644 filename` (or `chmod +rw filename`) on each locked file, then try opening them again.
+</details>
+
+---
+
+**5 — Now You See Me** `macOS / Linux only`
+
+<details>
+<summary>Reveal technique & solution</summary>
+
+Prepends a `.` to every filename. On macOS and Linux, any file starting with a dot is hidden from Finder and standard `ls` output by default.
+
+**Fix:** Run `ls -a` in Terminal to reveal hidden files, then rename each one to remove the leading dot.
+</details>
+
+---
+
+**6 — Something Keeps Coming Back** `All platforms`
+
+<details>
+<summary>Reveal technique & solution</summary>
+
+A background thread running inside the game re-locks your files every 4 seconds — so any fix you apply gets undone almost immediately.
+
+**Fix:** Close the game entirely first, then rename your files back. Alternatively, if you're fast enough, you can fix the files and click "I fixed them!" before the 4-second timer fires.
+</details>
 
 ---
 
