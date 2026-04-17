@@ -1,0 +1,20 @@
+# Ren'Py cache and compiled files
+game/cache/
+game/**/*.rpyc
+game/**/*.rpyb
+game/tl/**/*.rpymc
+game/tl/**/*.rpym
+
+# Save data (user-specific, not part of source)
+game/saves/
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Ren'Py logs
+log.txt
+traceback.txt
+
+# Duplicate image source folder (images/ is the canonical copy)
+game/student images/
